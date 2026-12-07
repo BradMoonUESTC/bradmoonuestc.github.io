@@ -1,2 +1,4 @@
 linkedin.com
 reddit.com
+# Google Scholar rejects automated GitHub runner requests with HTTP 403.
+^https://scholar\.google\.com/
